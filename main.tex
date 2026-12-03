@@ -1,0 +1,244 @@
+%-------------------------
+% Resume in Latex
+% Author : Matty
+% Based on: https://github.com/jakegut/resume (which was based on https://github.com/sb2nov/resume)
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+
+\input{glyphtounicode}
+
+% -------------------- FONT --------------------
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+% \addtolength{\topmargin}{-1in} % Default was -.5in
+\addtolength{\textheight}{1.0in}
+\usepackage[
+top    = 0in,
+bottom = 0.5in,
+left   = 0.5in,
+right  = 0.5in]{geometry}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Subsection formatting
+\titleformat{\subsection}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{\hspace{-.15in}}{0em}{}[\color{black}\vspace{-8pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% -------------------- CUSTOM COMMANDS --------------------
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[5]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\setlength{\footskip}{4.08003pt}
+
+% -------------------- START OF DOCUMENT --------------------
+\begin{document}
+
+\begin{flushright} \end{flushright}
+
+\begin{minipage}[t]{0.6\textwidth}
+  \textbf{\Huge \fontsize{40pt}{40pt}\selectfont Saksham Goyal} \\
+  \small {Virginia, USA \\ Phone: 256-631-9758}
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.35\textwidth}
+  \raggedleft
+    \small 
+    \href{https://github.com/sakgoyal}{\underline{github.com/sakgoyal}} $  $ \faIcon{github} \\
+    \small 
+    % \href{https://saksham.dev} {\underline{saksham.dev}} \faIcon{code} \\
+    \small 
+    \href{https://linkedin.com/in/sakgoyal}{\underline{linkedin.com/in/sakgoyal}} $  $ \faIcon{linkedin} \\
+    \small 
+    \href{mailto:sakgoy2001@gmail.com} {\underline{sakgoy2001@gmail.com}} \faIcon{envelope}
+    \small
+\end{minipage}
+
+
+% -------------------- EDUCATION --------------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {George Mason University} {August 2024 - May 2026}
+      {Masters of Science in Computer Engineering}{ GPA 3.7} 
+      { - Machine Learning and Digital System Design}
+
+    \vspace{2pt}
+    
+    \resumeSubheading
+      {Virginia Tech}{August 2019 - Dec 2023}
+      {Bachelor of Science in Computer Engineering}{ GPA 3.2} 
+      { - Machine Learning and Cyber Security Focus}
+
+  \resumeSubHeadingListEnd
+
+ % -------------------- EXPERIENCE --------------------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+        \resumeProjectHeading
+          {\textbf{AI Engineer} $|$ \footnotesize\emph{Insight Global}}{Jan 2026 - Current}
+          {\small{
+          \resumeItemListStart
+          \resumeItem{Developed various automated AI based solutions for ingesting documents into structured formats}
+          \resumeItem{Created human in the loop workflows with RBAC (role based access) controls of the system}
+          \resumeItem{Utilized Snowflake shares for ingesting data between teams and creating DDLs to manage schemas}
+          \resumeItem{Bring various legacy services up to modern standards as required by the platform team}
+          \resumeItem{Migrated projects between AWS accounts and set up Terraform for required infrastructure for systems}
+          \resumeItem{Sat at the bleeding edge of infrastructure improvements to guide the team on navigating new systems}
+          \resumeItem{Improved the security of systems and running services by monitoring Wiz alerts}
+          \resumeItem{Improved developer experience by documenting on-boarding to systems}
+          \resumeItemListEnd
+          }}
+
+        \resumeProjectHeading
+          {\textbf{Software Engineer} $|$ \footnotesize\emph{ConstructWorks AI}}{July 2023 - Aug 2024}
+          {\small{
+          \resumeItemListStart
+          \resumeItem{Developing AI-assisted attorney case management software using Next.js to create backend database \\ APIs and improving the application UX design}
+          \resumeItem{Utilized PostgreSQL and Prisma ORM to connect the backend to the Database}
+          \resumeItem{Integrated AI-driven features to streamline document analysis, case tracking, and legal research automation} 
+          \resumeItem{Heavy use of type validation to ensure correctness and stability for customers} 
+          \resumeItemListEnd
+          }}
+
+          \resumeProjectHeading
+          {\textbf{Teaching Assistant} $|$ \footnotesize\emph{Virginia Tech}}{Aug 2023 - Dec 2023}
+          {\small{
+          \resumeItemListStart
+          \resumeItem{Demonstrated strong grasp of fundamental core concepts like, data structures, and algorithms}
+          \resumeItem{Conveyed abstract programming topics in a student-friendly manner}
+          \resumeItem{Graded assignments, offered constructive feedback, and managed 50 students progress} 
+          \resumeItemListEnd
+          }}
+        
+        \resumeProjectHeading
+          {\textbf{Senior Design Project} $|$ \footnotesize\emph{Dominion Energy}}{Aug 2022 -- May 2023}
+          {\small{
+          \resumeItemListStart
+          \resumeItem{Implemented solutions to distribute data center applications, alleviating power demands from constrained utilities}
+          \resumeItem{Improve system integrity and reduced physical attack surface vector}
+          \resumeItem{Implemented a system to migrate workloads based on demand on critical cloud infrastructure}
+          \resumeItem{Wrote Python application to migrate running tasks, troubleshooting errors through the debugging process}
+          \resumeItem{Utilized API wrappers for Unix commands and set up cron jobs} 
+          \resumeItemListEnd
+          }}
+          
+    \resumeSubHeadingListEnd 
+
+% -------------------- SKILLS --------------------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    \begin{tabular}{l@{:}l}
+    \vspace{1pt}
+    \textbf{Operating Systems {} }&{ Windows, Linux (RHEL, Debian) } \\
+    \vspace{1pt}
+    \textbf{Languages }&{ C/C++, Python, Typescript / Javascript, VHDL, Verilog } \\
+     \vspace{1pt}
+     \textbf{Infrastructure }&{ Kubernetes, Docker, AWS, Clouflare } \\
+     \vspace{1pt}
+     \textbf{Tools }&{ GitHub CI/CD, Unix Shell, Debugging, VS Code, EDA (Vivado, Quartus, Synopsys)} \\
+     
+\end{tabular}    
+    }}
+ \end{itemize}
+
+% -------------------- PROJECTS --------------------
+\section{Projects}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+          {\textbf{Ladybird Browser Project} {}}{Dec 2024 - Jan 2026}
+          {\small{
+          \resumeItemListStart
+          \resumeItem{Contributing to the Ladybird Browser Project}
+          \resumeItem{Implemented several features from the W3C specification}
+          \resumeItem{Contributed to open source software through github and followed contribution guidelines}
+          \resumeItemListEnd
+          }}
+        \resumeProjectHeading
+          {\textbf{Verilog WASM Engine} {}}{Jan 2025 - Jan 2026}
+          {\small{
+          \resumeItemListStart
+          \resumeItem{Designing a WASM engine in hardware to accelerate performance of web applications }
+          \resumeItem{Simulated the design with ModelSim and Verilog using the WASM specification}
+          \resumeItem{Create test benches with thousands of test cases to ensure correct execution and fast performance}
+          \resumeItemListEnd
+          }}         
+        
+          
+    \resumeSubHeadingListEnd
+
+
+\end{document}
