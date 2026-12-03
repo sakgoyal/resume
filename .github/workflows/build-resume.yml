@@ -1,0 +1,40 @@
+name: Build and Publish Resume
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Compile LaTeX document
+        uses: xu-cheng/latex-action@v4
+        with:
+          root_file: main.tex
+
+      - name: Rename output PDF
+        run: mv main.pdf resume.pdf
+
+      - name: Update moving 'latest' tag
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git tag -fa latest -m "Latest resume build"
+          git push -f origin latest
+
+      - name: Publish to 'latest' release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: latest
+          name: Latest Resume
+          files: resume.pdf
+          make_latest: true
